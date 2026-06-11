@@ -3,6 +3,8 @@ package com.team.league.service.impl;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
+import java.util.List;
+
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
@@ -39,6 +41,30 @@ class PlayerManagementServiceImplTest {
     @Test
     void rosterSizeTest(){
         assertEquals(5, playerServiceTest.rosterSize());
+    }
+
+    @Test
+    void findPlayersByRoleTest(){
+        // 1. Llamamos al método a través del servicio y guardamos el resultado en una Lista
+        List<Player> midLaners = playerServiceTest.findPlayersByRole(Role.MID);
+
+        // 2. Comprobamos que la lista no sea null y que tenga exactamente 1 jugador (Kerios)
+        assertNotNull(midLaners);
+        assertEquals(1, midLaners.size(), "Debería haber exactamente 1 jugador en el rol de MID");
+
+        // 3. Comprobamos que el jugador que está dentro de la lista sea efectivamente Kerios
+        assertEquals(Kerios, midLaners.get(0), "El jugador en la posición MID debería ser Kerios");
+
+        List<Player> junglers = playerServiceTest.findPlayersByRole(Role.JUNGLE);
+
+        // 2. Comprobamos que la lista no sea null y que tenga exactamente 1 jugador (Kerios)
+        assertNotNull(junglers);
+        assertEquals(3, junglers.size(), "Debería haber exactamente 1 jugador en el rol de JUNGLE");
+
+        // 3. Comprobamos que el jugador que está dentro de la lista sea efectivamente Kerios
+        assertEquals(Xokas, midLaners.get(0), "El jugador en la posición MID debería ser Xokas");
+
+
     }
 
 }

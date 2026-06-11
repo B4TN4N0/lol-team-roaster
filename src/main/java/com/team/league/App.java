@@ -46,20 +46,20 @@ public class App {
          * Muestra el listado de jugadores con su información
          */
         playerService.listRoster();
-    }
-}
+
         /*
          * Historia de Usuario 3: Buscar jugadores por Rol
-/*         */
-/*        System.out.println("\n3. Buscando jugadores por rol...\n");
-/*        List<Player> midLaners = playerService.findPlayersByRole(Role.MID);
-/*        System.out.println("Jugadores en el rol de MID:");
-/*        midLaners.forEach(System.out::println);
-/*
-/*        /*
-/*         * Historia de Usuario 4: Cambio de experiencia (Rango de Liga)
-/*         * Cambia el nivel de Elo/experiencia de un jugador
-/*         * Elyoya sube de GRANDMASTER a CHALLENGER
+         */
+        System.out.println("\n3. Buscando jugadores por rol...\n");
+        List<Player> midLaners = playerService.findPlayersByRole(Role.MID);
+        System.out.println("Jugadores en el rol de MID:");
+        midLaners.forEach(System.out::println);
+        }
+}
+        /*
+         * Historia de Usuario 4: Cambio de experiencia (Rango de Liga)
+         * Cambia el nivel de Elo/experiencia de un jugador
+         * Elyoya sube de GRANDMASTER a CHALLENGER
 /*         */
 /*        System.out.println("\n4. Actualización de rango (Experiencia)...\n");
 /*        playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
