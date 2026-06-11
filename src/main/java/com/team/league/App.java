@@ -37,7 +37,7 @@ public class App {
         Player hyllissang = playerService.createPlayer("Hylissang", 4, Role.SUPPORT,
                 ExperienceLevel.MASTER, Shift.MORNING);
 
-        // Visualiza el número de jugadores en la plantilla
+      // Visualiza el número de jugadores en la plantilla
         System.out.println("\n2. Jugadores creados en la plantilla:\n");
 
         System.out.println("Jugadores dados de alta: %d\n".formatted(playerService.rosterSize()));
@@ -46,43 +46,45 @@ public class App {
          * Muestra el listado de jugadores con su información
          */
         playerService.listRoster();
-
-        /*
-         * Historia de Usuario 3: Buscar jugadores por Rol
-         */
-        System.out.println("\n3. Buscando jugadores por rol...\n");
-        List<Player> midLaners = playerService.findPlayersByRole(Role.MID);
-        System.out.println("Jugadores en el rol de MID:");
-        midLaners.forEach(System.out::println);
-
-        /*
-         * Historia de Usuario 4: Cambio de experiencia (Rango de Liga)
-         * Cambia el nivel de Elo/experiencia de un jugador
-         * Elyoya sube de GRANDMASTER a CHALLENGER
-         */
-        System.out.println("\n4. Actualización de rango (Experiencia)...\n");
-        playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
-        System.out.println("El jugador " + elyoya.getName() + " cambió su nivel a " + elyoya.getExperienceLevel().name());
-        System.out.println("Jugador: " + elyoya.toString());
-
-        /*
-         * Historia de Usuario 5: Estadísticas por nivel de experiencia
-         * getExperienceLevelStatistics() devuelve un mapa con el rango y la cantidad de jugadores
-         */
-        System.out.println("\n5. Estadísticas por rango de liga:\n");
-        Map<String, Long> experienceStats = playerService.getExperienceLevelStatistics();
-        experienceStats.forEach((level, count) ->
-                System.out.println(level + ": " + count + " jugadores"));
-
-        /*
-         * Historia de Usuario 6: Verificar cobertura de turnos de entrenamiento
-         * Verifica si cada rol tiene cubiertos los 3 turnos de entrenamiento del día
-         */
-        System.out.println("\n6. Verificando cobertura de turnos de entrenamiento por rol...\n");
-        for (Role role : Role.values()) {
-            boolean isFullyCovered = playerService.isRoleFullyCovered(role);
-            System.out.println("Rol " + role + ": " +
-                    (isFullyCovered ? "Cubierto en todos los turnos" : "Faltan turnos por cubrir"));
-        }
     }
 }
+        /*
+         * Historia de Usuario 3: Buscar jugadores por Rol
+/*         */
+/*        System.out.println("\n3. Buscando jugadores por rol...\n");
+/*        List<Player> midLaners = playerService.findPlayersByRole(Role.MID);
+/*        System.out.println("Jugadores en el rol de MID:");
+/*        midLaners.forEach(System.out::println);
+/*
+/*        /*
+/*         * Historia de Usuario 4: Cambio de experiencia (Rango de Liga)
+/*         * Cambia el nivel de Elo/experiencia de un jugador
+/*         * Elyoya sube de GRANDMASTER a CHALLENGER
+/*         */
+/*        System.out.println("\n4. Actualización de rango (Experiencia)...\n");
+/*        playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
+/*        System.out.println("El jugador " + elyoya.getName() + " cambió su nivel a " + elyoya.getExperienceLevel().name());
+/*        System.out.println("Jugador: " + elyoya.toString());
+/*
+/*        /*
+/*         * Historia de Usuario 5: Estadísticas por nivel de experiencia
+/*         * getExperienceLevelStatistics() devuelve un mapa con el rango y la cantidad de jugadores
+/*         */
+/*        System.out.println("\n5. Estadísticas por rango de liga:\n");
+/*        Map<String, Long> experienceStats = playerService.getExperienceLevelStatistics();
+/*        experienceStats.forEach((level, count) ->
+/*                System.out.println(level + ": " + count + " jugadores"));
+/*
+/*        /*
+/*         * Historia de Usuario 6: Verificar cobertura de turnos de entrenamiento
+/*         * Verifica si cada rol tiene cubiertos los 3 turnos de entrenamiento del día
+/*         */
+/*        System.out.println("\n6. Verificando cobertura de turnos de entrenamiento por rol...\n");
+/*        for (Role role : Role.values()) {
+/*            boolean isFullyCovered = playerService.isRoleFullyCovered(role);
+/*            System.out.println("Rol " + role + ": " +
+/*                    (isFullyCovered ? "Cubierto en todos los turnos" : "Faltan turnos por cubrir"));
+/*        }
+/*    }
+/*}
+/* */
