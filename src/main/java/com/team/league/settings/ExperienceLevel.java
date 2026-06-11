@@ -2,7 +2,7 @@ package com.team.league.settings;
 
 public enum ExperienceLevel {
     IRON("HIERRO"), BRONZE("BRONCE"), SILVER("PLATA"), GOLD("ORO"),
-    PLATINUM("PLATINO"), EMERALD("ESMERALDA"), DIAMOND("DIAMANTE")
+    PLATINUM("PLATINO"), EMERALD("ESMERALDA"), DIAMOND("DIAMANTE"),
     MASTER("MASTER"), GRANDMASTER("GRANDMASTER"), CHALLENGER("CHALLENGER");
 
     private final String elo;
