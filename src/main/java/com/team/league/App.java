@@ -1,11 +1,11 @@
 package com.team.league;
 
-import com.lolteam.roster.model.Role;
-import com.lolteam.roster.model.Player;
-import com.lolteam.roster.model.ExperienceLevel;
-import com.lolteam.roster.model.Shift;
-import com.lolteam.roster.service.PlayerManagementService;
-import com.lolteam.roster.service.impl.PlayerManagementServiceImpl;
+import com.team.league.settings.Role;
+import com.team.league.settings.Player;
+import com.team.league.settings.ExperienceLevel;
+import com.team.league.settings.Shift;
+import com.team.league.service.PlayerManagementService;
+import com.team.league.service.impl.PlayerManagementServiceImpl;
 
 import java.util.List;
 import java.util.Map;
