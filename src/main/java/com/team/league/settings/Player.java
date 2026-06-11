@@ -8,7 +8,7 @@ public class Player {
     private ExperienceLevel experienceLevel;
     private Shift shift;
 
-    Player(String nick, Integer id, Role role, ExperienceLevel elo, Shift shift){
+    public Player(String nick, Integer id, Role role, ExperienceLevel elo, Shift shift){
         this.nickname = nick;
         this.id = id;
         this.role = role;
