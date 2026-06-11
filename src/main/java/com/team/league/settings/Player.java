@@ -4,11 +4,11 @@ public class Player {
 
     private final String nickname;
     private Integer id;
-    private String role;
-    private String experienceLevel;
-    private String shift;
+    private Role role;
+    private ExperienceLevel experienceLevel;
+    private Shift shift;
 
-    Player(String nick, Integer id, String role, String elo, String shift){
+    Player(String nick, Integer id, Role role, ExperienceLevel elo, Shift shift){
         this.nickname = nick;
         this.id = id;
         this.role = role;
@@ -16,15 +16,15 @@ public class Player {
         this.shift = shift;
     }
 
-    public void setShift(String shift){
+    public void setShift(Shift shift){
         this.shift = shift;
     }
 
-    public void setExperienceLevel(String elo){
+    public void setExperienceLevel(ExperienceLevel elo){
         this.experienceLevel = elo;
     }
 
-    public void setRole(String role){
+    public void setRole(Role role){
         this.role = role;
     }
 
@@ -36,15 +36,15 @@ public class Player {
         return this.id;
     }
 
-    public String getRole(){
+    public Role getRole(){
         return this.role;
     }
 
-    public String getExperienceLevel(){
+    public ExperienceLevel getExperienceLevel(){
         return this.experienceLevel;
     }
 
-    public String getShift(){
+    public Shift getShift(){
         return this.shift;
     }
 
