@@ -7,27 +7,28 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-public class PlayerTest {
+class PlayerTest {
 
    private Player Werlyb;
 
    @BeforeEach
-   public  void crearJugador(){
-    Werlyb = new Player("GIANTS Werlyb", 0, Role.TOP, ExperienceLevel.MASTER, Shift.AFTERNOON);
+   void crearJugador(){
+      Werlyb = new Player("GIANTS Werlyb", 0, Role.TOP, ExperienceLevel.MASTER, Shift.AFTERNOON);
+
    }
 
    @Test
-   public void jugadorExiste(){
-    assertNotNull(Werlyb);
+   void jugadorExiste(){
+      assertNotNull(Werlyb);
    }
 
    @Test
-   public void nicknameJugador(){
-    assertEquals("GIANTS Werlyb", Werlyb.getNickname());
+   void nicknameJugador(){
+      assertEquals("GIANTS Werlyb", Werlyb.getNickname());
    }
 
    @Test
-   public void eloJugador(){
+   void eloJugador(){
     assertEquals(ExperienceLevel.MASTER, Werlyb.getExperienceLevel());
    }
 
