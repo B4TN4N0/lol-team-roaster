@@ -11,4 +11,5 @@ public interface PlayerManagementService {
     public Integer rosterSize();
     public void listRoster();
     public List<Player> findPlayersByRole(Role role);
+    public void changePlayerExperienceLevel(Player player, ExperienceLevel elo);
 }

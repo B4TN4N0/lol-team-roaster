@@ -37,4 +37,10 @@ public class PlayerManagementServiceImpl implements PlayerManagementService{
             .toList();
         return playersByRole;
     }
+
+    @Override
+    public void changePlayerExperienceLevel(Player player, ExperienceLevel nuevoElo){
+        player.setExperienceLevel(nuevoElo);
+    }
+
 }

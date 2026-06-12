@@ -54,18 +54,18 @@ public class App {
         List<Player> midLaners = playerService.findPlayersByRole(Role.MID);
         System.out.println("Jugadores en el rol de MID:");
         midLaners.forEach(System.out::println);
-        }
-}
+
+
         /*
          * Historia de Usuario 4: Cambio de experiencia (Rango de Liga)
          * Cambia el nivel de Elo/experiencia de un jugador
          * Elyoya sube de GRANDMASTER a CHALLENGER
-/*         */
-/*        System.out.println("\n4. Actualización de rango (Experiencia)...\n");
-/*        playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
-/*        System.out.println("El jugador " + elyoya.getName() + " cambió su nivel a " + elyoya.getExperienceLevel().name());
-/*        System.out.println("Jugador: " + elyoya.toString());
-/*
+         */
+        System.out.println("\n4. Actualización de rango (Experiencia)...\n");
+        playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
+        System.out.println("El jugador " + elyoya.getNickname() + " cambió su nivel a " + elyoya.getExperienceLevel().name());
+        System.out.println("Jugador: " + elyoya.toString());
+    }}
 /*        /*
 /*         * Historia de Usuario 5: Estadísticas por nivel de experiencia
 /*         * getExperienceLevelStatistics() devuelve un mapa con el rango y la cantidad de jugadores
@@ -87,4 +87,4 @@ public class App {
 /*        }
 /*    }
 /*}
-/* */
+/**/

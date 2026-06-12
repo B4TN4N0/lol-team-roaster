@@ -3,10 +3,10 @@ package com.team.league.settings;
 public class Player {
 
     private final String nickname;
-    private Integer id;
-    private Role role;
+    private final Integer id;
+    private final Role role;
     private ExperienceLevel experienceLevel;
-    private Shift shift;
+    private final Shift shift;
 
     public Player(String nick, Integer id, Role role, ExperienceLevel elo, Shift shift){
         this.nickname = nick;
@@ -16,16 +16,8 @@ public class Player {
         this.shift = shift;
     }
 
-    public void setShift(Shift shift){
-        this.shift = shift;
-    }
-
     public void setExperienceLevel(ExperienceLevel elo){
         this.experienceLevel = elo;
-    }
-
-    public void setRole(Role role){
-        this.role = role;
     }
 
     public String getNickname(){
