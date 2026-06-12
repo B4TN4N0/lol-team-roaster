@@ -53,7 +53,7 @@ class PlayerManagementServiceImplTest {
         assertEquals(1, midLaners.size(), "Debería haber exactamente 1 jugador en el rol de MID");
 
         // 3. Comprobamos que el jugador que está dentro de la lista sea efectivamente Kerios
-        assertEquals(Kerios, midLaners.get(0), "El jugador en la posición MID debería ser Kerios");
+        assertEquals(Kerios, midLaners.get(0), "El jugador en la posición MID 0 debería ser Kerios");
 
         List<Player> junglers = playerServiceTest.findPlayersByRole(Role.JUNGLE);
 
@@ -62,9 +62,14 @@ class PlayerManagementServiceImplTest {
         assertEquals(3, junglers.size(), "Debería haber exactamente 3 jugadores en el rol de JUNGLE");
 
         // 3. Comprobamos que el jugador que está dentro de la lista sea efectivamente Kerios
-        assertEquals(Xokas, junglers.get(0), "El jugador en la posición JUNGLA debería ser Xokas");
+        assertEquals(ElMillor, junglers.get(2), "El jugador en la posición JUNGLA 2 debería ser ElMillor");
 
 
     }
 
+    @Test
+    void changePlayerExperienceLevelTest(){
+        playerServiceTest.changePlayerExperienceLevel(Pochipoom, ExperienceLevel.CHALLENGER);
+        assertEquals(ExperienceLevel.CHALLENGER, Pochipoom.getExperienceLevel());
+    }
 }
