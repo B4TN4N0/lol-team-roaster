@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 import java.util.List;
+import java.util.Map;
 
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
@@ -69,7 +70,19 @@ class PlayerManagementServiceImplTest {
 
     @Test
     void changePlayerExperienceLevelTest(){
-        playerServiceTest.changePlayerExperienceLevel(Pochipoom, ExperienceLevel.CHALLENGER);
-        assertEquals(ExperienceLevel.CHALLENGER, Pochipoom.getExperienceLevel());
+        playerServiceTest.changePlayerExperienceLevel(Xokas, ExperienceLevel.BRONZE);
+        assertEquals(ExperienceLevel.BRONZE, Xokas.getExperienceLevel());
+    }
+
+    @Test
+    void getExperienceLevelStatisticsTest() {
+        Map<String, Long> stats = playerServiceTest.getExperienceLevelStatistics();
+
+        // Comprobamos que el mapa no sea null
+        assertNotNull(stats);
+
+        // Buscamos usando estrictamente Strings literales en mayúsculas
+        // (Ajusta los números según los jugadores que metas en tu @BeforeEach)
+        assertEquals(3L, stats.get("MASTER"));
     }
 }

@@ -65,26 +65,25 @@ public class App {
         playerService.changePlayerExperienceLevel(elyoya, ExperienceLevel.CHALLENGER);
         System.out.println("El jugador " + elyoya.getNickname() + " cambió su nivel a " + elyoya.getExperienceLevel().name());
         System.out.println("Jugador: " + elyoya.toString());
-    }}
-/*        /*
-/*         * Historia de Usuario 5: Estadísticas por nivel de experiencia
-/*         * getExperienceLevelStatistics() devuelve un mapa con el rango y la cantidad de jugadores
-/*         */
-/*        System.out.println("\n5. Estadísticas por rango de liga:\n");
-/*        Map<String, Long> experienceStats = playerService.getExperienceLevelStatistics();
-/*        experienceStats.forEach((level, count) ->
-/*                System.out.println(level + ": " + count + " jugadores"));
-/*
-/*        /*
-/*         * Historia de Usuario 6: Verificar cobertura de turnos de entrenamiento
-/*         * Verifica si cada rol tiene cubiertos los 3 turnos de entrenamiento del día
-/*         */
-/*        System.out.println("\n6. Verificando cobertura de turnos de entrenamiento por rol...\n");
-/*        for (Role role : Role.values()) {
-/*            boolean isFullyCovered = playerService.isRoleFullyCovered(role);
-/*            System.out.println("Rol " + role + ": " +
-/*                    (isFullyCovered ? "Cubierto en todos los turnos" : "Faltan turnos por cubrir"));
-/*        }
-/*    }
-/*}
-/**/
+
+        /*
+         * Historia de Usuario 5: Estadísticas por nivel de experiencia
+         * getExperienceLevelStatistics() devuelve un mapa con el rango y la cantidad de jugadores
+         */
+        System.out.println("\n5. Estadísticas por rango de liga:\n");
+        Map<String, Long> experienceStats = playerService.getExperienceLevelStatistics();
+        experienceStats.forEach((level, count) ->
+                System.out.println(level + ": " + count + " jugadores"));
+
+        /*
+         * Historia de Usuario 6: Verificar cobertura de turnos de entrenamiento
+         * Verifica si cada rol tiene cubiertos los 3 turnos de entrenamiento del día
+         */
+        System.out.println("\n6. Verificando cobertura de turnos de entrenamiento por rol...\n");
+        for (Role role : Role.values()) {
+            boolean isFullyCovered = playerService.isRoleFullyCovered(role);
+            System.out.println("Rol " + role + ": " +
+                    (isFullyCovered ? "Cubierto en todos los turnos" : "Faltan turnos por cubrir"));
+        }
+    }
+}

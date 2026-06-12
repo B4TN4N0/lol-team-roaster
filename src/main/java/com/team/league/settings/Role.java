@@ -4,8 +4,8 @@ public enum Role {
     TOP("TOP"),
     JUNGLE("JUNGLA"),
     MID("MEDIO"),
-    ADC("ADC - BOT"),
-    SUPPORT("SUPPORT - BOT");
+    ADC("ADC"),
+    SUPPORT("SUPPORT");
 
     private final String roleText;
 
