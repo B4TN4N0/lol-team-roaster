@@ -59,10 +59,10 @@ class PlayerManagementServiceImplTest {
 
         // 2. Comprobamos que la lista no sea null y que tenga exactamente 1 jugador (Kerios)
         assertNotNull(junglers);
-        assertEquals(3, junglers.size(), "Debería haber exactamente 1 jugador en el rol de JUNGLE");
+        assertEquals(3, junglers.size(), "Debería haber exactamente 3 jugadores en el rol de JUNGLE");
 
         // 3. Comprobamos que el jugador que está dentro de la lista sea efectivamente Kerios
-        assertEquals(Xokas, midLaners.get(0), "El jugador en la posición MID debería ser Xokas");
+        assertEquals(Xokas, junglers.get(0), "El jugador en la posición JUNGLA debería ser Xokas");
 
 
     }
