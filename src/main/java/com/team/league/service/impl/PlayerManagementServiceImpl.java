@@ -29,4 +29,12 @@ public class PlayerManagementServiceImpl implements PlayerManagementService{
     public void listRoster(){
         team.forEach(System.out::println);
     }
+
+    @Override
+    public List<Player> findPlayersByRole(Role role){
+        List<Player> playersByRole = team.stream()
+            .filter(player -> player.getRole() == role)
+            .toList();
+        return playersByRole;
+    }
 }

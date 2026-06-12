@@ -1,5 +1,7 @@
 package com.team.league.service;
 
+import java.util.List;
+
 import com.team.league.settings.*;
 
 public interface PlayerManagementService {
@@ -8,4 +10,5 @@ public interface PlayerManagementService {
 
     public Integer rosterSize();
     public void listRoster();
+    public List<Player> findPlayersByRole(Role role);
 }
